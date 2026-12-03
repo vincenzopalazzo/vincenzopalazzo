@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=vincenzopalazzo&theme=2)](https://git-wrapped.com/profiles/vincenzopalazzo?theme=2)
+[![@vincenzopalazzo's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=vincenzopalazzo&theme=0)](https://git-wrapped.com/2026/vincenzopalazzo)
 
 </div>
 
