@@ -10,6 +10,12 @@
   </p>
 </div>
 
+<div align="center">
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=vincenzopalazzo&theme=2)](https://git-wrapped.com/profiles/vincenzopalazzo?theme=2)
+
+</div>
+
 Two independent tracks, same funding page.
 
 **Lightning** — protocol review in [rust-lightning / LDK](https://github.com/lightningdevkit/rust-lightning), BOLT12, [lnprototest](https://github.com/rustyrussell/lnprototest), and [lampo.rs](https://github.com/vincenzopalazzo/lampo.rs).
